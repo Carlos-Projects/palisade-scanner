@@ -6,6 +6,6 @@ lxml==6.0.2
 pydantic-settings==2.15.0
 pydantic==2.12.5
 pydantic_core==2.48.0
-pytest-httpx==0.36.2
+pytest-httpx==1.0.0
 rich==14.3.4
 typer==0.27.1
